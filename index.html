@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AAYU UNIVERSE | Cinematic Fan Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:italic&family=Noto+Sans+KR:wght@300;400;700;900&family=Cinzel:wght@400;700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="cinematic-theme">
+    <!-- Atmospheric Background -->
+    <div class="stars-container" id="stars-canvas"></div>
+    <div class="nebula-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="cinematic-nav">
+        <div class="logo-v3">AAYU <span>UNIVERSE</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">HOME</a></li>
+            <li><a href="#commission">COMMISSION</a></li>
+            <li><a href="#gallery">GALLERY</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><a href="https://www.youtube.com/@ayuv0918" target="_blank"><i class="fab fa-youtube"></i></a></li>
+            <li><a href="https://www.sooplive.co.kr/station/ayu0918v" target="_blank"><i class="fas fa-tv"></i></a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-v3 video-hero">
+        <div class="video-bg-container">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="MAIN.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <span class="cinematic-badge">AAYU Princess Gallery</span>
+            <h1 class="glitch-title" data-text="아유앙레아엔">아유앙레아엔</h1>
+            <p class="hero-tagline">"천국에서 내려온 단 하나의 찬란한 별"</p>
+            <div class="hero-actions">
+                <button class="btn-glow" onclick="window.open('https://crepe.cm/@ayu0918/q2620l4i', '_blank')">커미션
+                    신청하기</button>
+                <button class="btn-outline"
+                    onclick="window.open('https://www.sooplive.co.kr/station/ayu0918v', '_blank')">방송국 구경가기</button>
+                <button class="btn-outline" onclick="window.open('https://www.youtube.com/@ayuv0918', '_blank')"><i
+                        class="fab fa-youtube"></i> YouTube</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Commission Info Section -->
+    <section id="commission" class="commission-section reveal">
+        <h2 class="cinematic-title">COMMISSION INFO</h2>
+        <div class="status-badge">🟢 CURRENTLY OPEN</div>
+
+        <div class="pricing-container">
+            <!-- LD Type -->
+            <div class="pricing-card">
+                <div class="p-tier">FULL ILLUSTRATION</div>
+                <div class="p-price">₩150,000~</div>
+                <ul class="p-features">
+                    <li>방송용 / 상업용</li>
+                    <li>고해상도 원본 제공</li>
+                    <li>배경 포함 가능</li>
+                    <li>수정 2회 무료</li>
+                </ul>
+                <button class="btn-card"
+                    onclick="window.open('https://crepe.cm/@ayu0918/q2620l4i', '_blank')">신청하기</button>
+            </div>
+
+            <!-- SD Type -->
+            <div class="pricing-card main-tier">
+                <div class="p-tier">SD CHARACTER</div>
+                <div class="p-price">₩50,000~</div>
+                <ul class="p-features">
+                    <li>귀여운 2등신/3등신</li>
+                    <li>방송 대기화면 추천</li>
+                    <li>투명화 파일 제공</li>
+                    <li>굿즈 제작 가능</li>
+                </ul>
+                <button class="btn-glow" onclick="window.open('https://crepe.cm/@ayu0918/q2620l4i', '_blank')">인기
+                    타입</button>
+            </div>
+
+            <!-- Emotes -->
+            <div class="pricing-card">
+                <div class="p-tier">EMOTES / BADGES</div>
+                <div class="p-price">₩30,000~</div>
+                <ul class="p-features">
+                    <li>트위치/숲 구독티콘</li>
+                    <li>3개 세트 할인</li>
+                    <li>움직이는 이모티콘 가능</li>
+                    <li>빠른 마감 가능</li>
+                </ul>
+                <button class="btn-card"
+                    onclick="window.open('https://crepe.cm/@ayu0918/q2620l4i', '_blank')">신청하기</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section id="gallery" class="gallery-section reveal">
+        <h2 class="cinematic-title">ARTWORK GALLERY</h2>
+
+        <div class="gallery-filter">
+            <button class="filter-btn active" data-filter="all">ALL</button>
+            <button class="filter-btn" data-filter="illus">ILLUSTRATION</button>
+            <button class="filter-btn" data-filter="live2d">LIVE 2D</button>
+            <button class="filter-btn" data-filter="emote">EMOTES</button>
+        </div>
+
+        <div class="gallery-grid">
+            <a href="https://crepe.cm/@ayu0918/q2620l4i" target="_blank" class="gallery-item illus">
+                <div class="g-img-box">
+                    <img src="1.png" alt="Artwork 1" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div class="g-overlay">
+                    <h3>Artwork 1</h3>
+                    <p>Portfolio Gallery</p>
+                </div>
+            </a>
+            <a href="https://crepe.cm/@ayu0918/q2620l4i" target="_blank" class="gallery-item illus">
+                <div class="g-img-box">
+                    <img src="2.png" alt="Artwork 2" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div class="g-overlay">
+                    <h3>Artwork 2</h3>
+                    <p>Portfolio Gallery</p>
+                </div>
+            </a>
+            <a href="https://crepe.cm/@ayu0918/q2620l4i" target="_blank" class="gallery-item illus">
+                <div class="g-img-box">
+                    <img src="3.png" alt="Artwork 3" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div class="g-overlay">
+                    <h3>Artwork 3</h3>
+                    <p>Portfolio Gallery</p>
+                </div>
+            </a>
+            <a href="https://crepe.cm/@ayu0918/q2620l4i" target="_blank" class="gallery-item illus">
+                <div class="g-img-box">
+                    <img src="4.png" alt="Artwork 4" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div class="g-overlay">
+                    <h3>Artwork 4</h3>
+                    <p>Portfolio Gallery</p>
+                </div>
+            </a>
+            <a href="https://crepe.cm/@ayu0918/q2620l4i" target="_blank" class="gallery-item illus">
+                <div class="g-img-box">
+                    <img src="5.png" alt="Artwork 5" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div class="g-overlay">
+                    <h3>Artwork 5</h3>
+                    <p>Portfolio Gallery</p>
+                </div>
+            </a>
+            <a href="https://crepe.cm/@ayu0918/q2620l4i" target="_blank" class="gallery-item illus">
+                <div class="g-img-box">
+                    <img src="6.png" alt="Artwork 6" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div class="g-overlay">
+                    <h3>Artwork 6</h3>
+                    <p>Portfolio Gallery</p>
+                </div>
+            </a>
+            <a href="https://crepe.cm/@ayu0918/q2620l4i" target="_blank" class="gallery-item illus">
+                <div class="g-img-box">
+                    <img src="7.png" alt="Artwork 7" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div class="g-overlay">
+                    <h3>Artwork 7</h3>
+                    <p>Portfolio Gallery</p>
+                </div>
+            </a>
+            <a href="https://crepe.cm/@ayu0918/q2620l4i" target="_blank" class="gallery-item illus">
+                <div class="g-img-box">
+                    <img src="8.png" alt="Artwork 8" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div class="g-overlay">
+                    <h3>Artwork 8</h3>
+                    <p>Portfolio Gallery</p>
+                </div>
+            </a>
+            <a href="https://crepe.cm/@ayu0918/q2620l4i" target="_blank" class="gallery-item illus">
+                <div class="g-img-box">
+                    <img src="9.png" alt="Artwork 9" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div class="g-overlay">
+                    <h3>Artwork 9</h3>
+                    <p>Portfolio Gallery</p>
+                </div>
+            </a>
+            <a href="https://crepe.cm/@ayu0918/q2620l4i" target="_blank" class="gallery-item illus">
+                <div class="g-img-box">
+                    <img src="10.png" alt="Artwork 10" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div class="g-overlay">
+                    <h3>Artwork 10</h3>
+                    <p>Portfolio Gallery</p>
+                </div>
+            </a>
+            <a href="https://crepe.cm/@ayu0918/q2620l4i" target="_blank" class="gallery-item illus">
+                <div class="g-img-box">
+                    <img src="11.png" alt="Artwork 11" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div class="g-overlay">
+                    <h3>Artwork 11</h3>
+                    <p>Portfolio Gallery</p>
+                </div>
+            </a>
+            <a href="https://crepe.cm/@ayu0918/q2620l4i" target="_blank" class="gallery-item illus">
+                <div class="g-img-box">
+                    <img src="12.png" alt="Artwork 12" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div class="g-overlay">
+                    <h3>Artwork 12</h3>
+                    <p>Portfolio Gallery</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="gallery-more">
+            <button class="btn-glow" onclick="window.open('https://crepe.cm/@ayu0918/q2620l4i', '_blank')">크리페에서 포트폴리오
+                더보기</button>
+        </div>
+    </section>
+
+    <!-- Contact / Request Section -->
+    <section id="contact" class="contact-section reveal">
+        <div class="contact-card">
+            <h2 class="cinematic-title">REQUEST COMMISSION</h2>
+            <p>세상에 단 하나뿐인 당신만의 아바타와 일러스트를 만나보세요.</p>
+            <div class="contact-actions">
+                <button class="btn-glow" onclick="window.open('https://crepe.cm/@ayu0918/q2620l4i', '_blank')">CREPE에서
+                    신청하기</button>
+                <button class="btn-outline" onclick="window.open('https://open.kakao.com/o/ssYYqfzf')">문의하기</button>
+            </div>
+            <div class="social-links-large">
+                <a href="https://www.youtube.com/@ayuv0918" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.sooplive.co.kr/station/ayu0918v" target="_blank"><i class="fas fa-tv"></i></a>
+                <a href="https://x.com/ayuv0918?t=-gSYyJKkLrtPB_-QJVauiQ&s=09" target="_blank"><i
+                        class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll To Top -->
+    <div class="scroll-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2024 Ayul Commission. All rights reserved.</p>
+        <p class="footer-note">Designed for Aayu AngReaEn</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
